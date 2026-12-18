@@ -1,0 +1,2 @@
+# show Julia as the language of the repository on GitHub
+*.ipynb linguist-language=Julia
