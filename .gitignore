@@ -1,11 +1,2 @@
-# data (too large for git, see README)
-*.mat
-*.zip
-
-# course material (not ours to share)
-Lab/
-julia_parallel_unmixing.pdf
-cells cell type *.js
-
-.ipynb_checkpoints/
-.vscode/
+# data 
+project_data.mat
